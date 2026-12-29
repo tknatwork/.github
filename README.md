@@ -6,6 +6,7 @@ GitHub shows these pages in every public project of this account that has no pag
 |---|---|
 | [How to help](CONTRIBUTING.md) | Reporting a problem, sharing an idea, suggesting a change |
 | [Security](SECURITY.md) | Telling me about a security fault, privately |
+| [Accessibility](ACCESSIBILITY.md) | What to do when something keeps you from using a project |
 | [Code of conduct](CODE_OF_CONDUCT.md) | How we treat each other |
 | [Questions for a report](.github/ISSUE_TEMPLATE/problem.yml) | The form you see when you open an issue |
 

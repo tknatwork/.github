@@ -28,6 +28,7 @@ body:
     id: where
     attributes:
       label: Your app and your computer
+      description: Also an aid, if you use one, for example a screen reader.
       placeholder: "For example: Claude Code on Windows 11"
   - type: input
     id: version
