@@ -1,0 +1,36 @@
+name: Report a problem
+description: Something does not work, or not the way you expected.
+title: "Problem: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This page is public.** Leave out private names, passwords and anything that others should not see.
+        Is it about security? Then please do not write it here. Use the [contact form](https://tusharkantnaik.com/connect).
+  - type: textarea
+    id: did
+    attributes:
+      label: What did you do, and what did you type?
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened?
+      description: Copy the message, if there was one.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect instead?
+  - type: input
+    id: where
+    attributes:
+      label: Your app and your computer
+      placeholder: "For example: Claude Code on Windows 11"
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: 'For the project folder template: say "check the folder" and copy the list code. Not sure? Write "not sure".'
