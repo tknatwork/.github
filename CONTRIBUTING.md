@@ -4,7 +4,8 @@ Thank you for having a look. You do not need to write code to help. Telling me w
 
 | You want to | Do this |
 |---|---|
-| Report a problem, or share an idea | Open an issue in that project: "Issues", then "New issue". Everyone can read it. |
+| Report a problem | Open an issue in that project: "Issues", then "New issue". Everyone can read it. |
+| Ask a question, share an idea, or show what you made | "Discussions" in that project, for example [for the Portable AI-native Project Folder Template](https://github.com/tknatwork/portable-ai-native-project-folder-template/discussions). Everyone can read it. No "Discussions" there? Open an issue. |
 | Do it without a GitHub account | For the Portable AI-native Project Folder Template: the [feedback form](https://tally.so/r/peVNzE). For everything else: my [contact form](https://tusharkantnaik.com/connect). |
 | Say that something keeps you from using a project, for example with a screen reader | See [Accessibility](https://github.com/tknatwork/.github/blob/main/ACCESSIBILITY.md). |
 | Report a security fault | Not in an issue, please. See [Security](https://github.com/tknatwork/.github/blob/main/SECURITY.md). |
