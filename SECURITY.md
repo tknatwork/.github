@@ -4,7 +4,8 @@
 
 ## Tell me privately
 
-- **With an answer:** my [contact form](https://tusharkantnaik.com/connect). Start your message with the word SECURITY.
+- **With a GitHub account, the best way:** open the project, then "Security and quality", then "Report a vulnerability". The report isn't public, and we can talk about it there. For the Portable AI-native Project Folder Template: [report it here](https://github.com/tknatwork/portable-ai-native-project-folder-template/security/advisories/new). A project without that button? Use the next way.
+- **Without a GitHub account:** my [contact form](https://tusharkantnaik.com/connect). Start your message with the word SECURITY, and I can write back to you.
 - **Without a name or an e-mail address:** for the Portable AI-native Project Folder Template you can use the [feedback form](https://tally.so/r/peVNzE). Start your answer with the word SAFETY. I can't write back to you there.
 
 ## What to write
