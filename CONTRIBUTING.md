@@ -6,6 +6,7 @@ Thank you for having a look. You do not need to write code to help. Telling me w
 |---|---|
 | Report a problem, or share an idea | Open an issue in that project: "Issues", then "New issue". Everyone can read it. |
 | Do it without a GitHub account | For the Portable AI-native Project Folder Template: the [feedback form](https://tally.so/r/peVNzE). For everything else: my [contact form](https://tusharkantnaik.com/connect). |
+| Say that something keeps you from using a project, for example with a screen reader | See [Accessibility](https://github.com/tknatwork/.github/blob/main/ACCESSIBILITY.md). |
 | Report a security fault | Not in an issue, please. See [Security](https://github.com/tknatwork/.github/blob/main/SECURITY.md). |
 | Change something yourself | Open an issue first and say what you would change. Please wait for an answer before you put a lot of work into it. |
 
