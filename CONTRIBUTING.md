@@ -20,6 +20,8 @@ Not every change can be taken in. I look after these projects alone, so an answe
 
 ## Before you send a change
 
+GitHub shows you a few short questions when you open a pull request. Please answer them, and check these points:
+
 - Leave out passwords, private names and other people's data.
 - Is a part of it made by someone else? Say who made it and under which licence.
 - Your change is shared under the licence of that project.

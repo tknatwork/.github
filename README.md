@@ -9,6 +9,7 @@ GitHub shows these pages in every public project of this account that has no pag
 | [Accessibility](ACCESSIBILITY.md) | What to do when something keeps you from using a project |
 | [Code of conduct](CODE_OF_CONDUCT.md) | How we treat each other |
 | [Questions for a report](.github/ISSUE_TEMPLATE/problem.yml) | The form you see when you open an issue |
+| [Questions for a change](.github/PULL_REQUEST_TEMPLATE.md) | The text you fill in when you send a change (a "pull request") |
 
 Looking for the Portable AI-native Project Folder Template? [It is here](https://github.com/tknatwork/portable-ai-native-project-folder-template).
 
